@@ -4,9 +4,9 @@ Sistema desktop em Python e Tkinter para cadastrar, pesquisar, listar, editar e 
 
 ## Integrantes
 
-- Aluno 1
-- Aluno 2
-- Aluno 3
+- Valdir
+- Tatson Oliveira Jácomo
+- Melissa Siduoski Dutra
 - Aluno 4
 
 ## Funcionalidades
