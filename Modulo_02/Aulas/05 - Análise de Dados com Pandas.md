@@ -1,4 +1,4 @@
-# 05 - Análise de Dados com Pandas
+# Tópico 05 - Análise de Dados com Pandas 🐼
 
 ## Objetivos da aula
 
@@ -40,13 +40,25 @@ Cada linha do nosso arquivo representa um registro de venda de um produto. Um pr
 
 # 2. Preparando o Ambiente
 
-Em um ambiente local com Python, execute no terminal:
+Crie um ambiente virtual com Python, execute no terminal:
+
+```bash
+python -m venv .venv
+```
+
+Após isso, precisamos ativar o ambiente criado, execute no terminal:
+
+```bash
+source .venv/Scripts/activate
+```
+
+No ambiente local criado com Python, execute no terminal:
 
 ```bash
 python -m pip install pandas
 ```
 
-Crie um arquivo chamado `analise_aula08.py` na mesma pasta de `vendas_aula08.csv`. Abra o terminal nessa pasta para executar os exemplos.
+Crie um arquivo chamado `analise.py` na mesma pasta de `vendas.csv`. Abra o terminal nessa pasta para executar os exemplos.
 
 Também é possível usar um notebook no Google Colab: envie o CSV para a área de arquivos da sessão antes de executar a leitura. Nesse ambiente, o Pandas normalmente já está disponível.
 
@@ -304,12 +316,12 @@ O caminho relativo salva o arquivo na pasta de execução. Execute o comando nov
 
 # 11. Exemplo Completo
 
-Salve como `analise_aula08.py` e execute com `python analise_aula08.py`, no terminal aberto na pasta do CSV:
+Salve como `analise.py` e execute com `python analise.py`, no terminal aberto na pasta do CSV:
 
 ```python
 import pandas as pd
 
-df = pd.read_csv("vendas_aula08.csv", encoding="utf-8")
+df = pd.read_csv("vendas.csv", encoding="utf-8")
 
 print("=== PRIMEIRAS LINHAS ===")
 print(df.head())
