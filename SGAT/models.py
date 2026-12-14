@@ -6,6 +6,7 @@ class OrdemServico:
         "Em andamento",
         "Concluído",
         "Entregue",
+        "Cancelada",
     )
 
     def __init__(
