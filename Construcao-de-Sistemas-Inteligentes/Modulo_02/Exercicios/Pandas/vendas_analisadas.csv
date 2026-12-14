@@ -1,0 +1,7 @@
+﻿produto,categoria,quantidade,preco_unitario,valor_total
+Caderno,Papel,3,20.0,60.0
+Caneta,Escrita,10,2.5,25.0
+Lápis,Escrita,8,1.5,12.0
+Caderno,Papel,2,20.0,40.0
+Caneta,Escrita,5,2.5,12.5
+Borracha,Não informada,4,3.0,12.0
